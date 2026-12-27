@@ -42,19 +42,6 @@ The target is whether the current trial is an error. The data is split keeping t
 (`shuffle=False`) so the model is tested on later trials than it trained on, which is the
 honest way to evaluate something sequential. The model reports test accuracy and ROC-AUC.
 
-## Honest caveats
-
-This is a toy project, and I want to be upfront about its limits:
-
-- The dataset is tiny (you generate it yourself in one sitting), therefore the model scores are
-  noisy and will swing a lot between runs.
-- A single person's data in one session isn't enough to train a robust predictor — the
-  point here is to demonstrate the full pipeline (data -> features -> model -> metric). Not
-  to claim a working lapse detector!!
-
-What I was actually practicing was to build temporal features from sequential data, avoiding
-data leakage with a time ordered split, and reading classification metrics critically.
-
 ## Running it
 
 ```bash
