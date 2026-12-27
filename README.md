@@ -42,7 +42,7 @@ The target is whether the current trial is an error. The data is split keeping t
 (`shuffle=False`) so the model is tested on later trials than it trained on, which is the
 honest way to evaluate something sequential. The model reports test accuracy and ROC-AUC.
 
-## Running it
+## How to run
 
 ```bash
 pip3 install -r requirements.txt
