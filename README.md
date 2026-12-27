@@ -4,14 +4,14 @@ An interactive Stroop task built with Streamlit that collects reaction time and 
 data as you play, then trains a small ML model to predict whether or not you're
 about to make an error on the next trial.
 
-I built this while learning classical machine learning, as a step up from an earlier ERP
-simulation project. The goal was to go end to end on a real ML pipeline, therefore to collect data,
-engineer features, train a model, and report honest metrics, on something I truly find
-interesting (cognitive psychology / attention).
+I built this while learning classical machine learning, as a step up from the earlier ERP
+simulation project (one of my other repos). The goal was to go end to end on a real ML pipeline, 
+therefore to collect data, engineer features, train a model, and report honest metrics, on 
+something I truly find interesting (cognitive psychology / attention).
 
 ## What a Stroop task is
 
-You're shown a color word (like "RED") printed in some ink color (like blue). Your job is
+You are shown a colour word (like "RED") printed in some ink colour (like blue). Your job is
 to respond to the **ink color**, ignoring what the word says. When the word and ink match
 (congruent) it's easy, but when they clash (incongruent) people are reliably slower and make
 more mistakes. It's a classic measure of attention and cognitive control.
@@ -69,5 +69,5 @@ streamlit run app.py
 - Python
 - Streamlit (the interactive app)
 - scikit-learn (logistic regression)
-- pandas / NumPy (data handling and features)
-- matplotlib / Altair (charts)
+- pandas/NumPy (data handling and features)
+- matplotlib/Altair (charts)
